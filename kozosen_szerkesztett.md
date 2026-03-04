@@ -10,8 +10,7 @@
 
 ## Farkas Larion Péter
 
-1. valami1
-1. valami2
+- igen
 
 ## Forgács Péter
 
